@@ -7,6 +7,7 @@ $ qemu-img create rhel84.img 20G
 $ wget http://calipso.linux.it.umich.edu/pulp/isos/UM/Library/content/dist/rhel8/8/x86_64/baseos/iso/rhel-8.4-x86_64-boot.iso
 $ root@amd123:~# qemu-system-x86_64 -boot d -cdrom /home/amd/Downloads/rhel-8.4-x86_64-boot.iso -vnc :1 -m 10096 -hda rhel84.img
 ..
+
 $$ Open vnc using utils like vncviewer @ '0.0.0.0:1 ' to continue with installation and see
 $
 $$ After installation .. check image readiness :
